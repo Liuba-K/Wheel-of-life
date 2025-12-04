@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Environment variables
+env/
+venv/
+.env
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+
+# Backend specific
+*.db
+*.sqlite3
+
+# Frontend build
+dist/
+build/
+*.local
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+logs/
+*.log
